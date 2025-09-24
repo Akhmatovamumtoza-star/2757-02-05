@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+           <div class="nav-left">
+             <a href="#">
+                <img src="images/Group 3614.png" alt="">
+            </a>
+           </div>
+           <ul class="nav-right">
+             <li><a href="">Home</a></li>
+             <li><a href="About us.html">About us</a></li>
+             <li><a href="">Create your plan</a></li>
+           </ul>
+        </nav>
+        <div class="container">
+         <div class="showcase">
+            <div class="showcase-left">
+                <h1>Good coffee is made simply.</h1>
+                <p>Start your mornings with the world’s best coffees. Try our expertly curated artisan coffees from our best roasters delivered directly to your door, at your schedule.</p>
+                <button>Start your mornings</button>
+            </div> 
+            <div class="showcase-right">
+                <img class="circle" src="images/image 40.png" alt="">
+                <img class="showcase-img" src="images/Rectangle 679 (1).png" alt="">
+            </div>
+         </div>
+        </div>
+    </header>
+    <main>
+        <section class="container__second">
+            <h1 class="main-text">Our collection</h1>
+            <div class="section-coffee__story">
+                <div class="section-img">
+                     <img src="images/kopi4.png" alt="">
+                </div>
+                <div class="section-text">
+                    <h1>Danche</h1>
+                    <p>Ethiopian hand-harvested blend densely packed with vibrant fruit notes.</p>
+                </div>
+            </div>
+                <div class="section-coffee__story">
+                <div class="section-text">
+                     <h1>Gran Espresso</h1>
+                     <p>Light and flavorful blend with cocoa and black pepper for an intense experience.</p>
+                </div>
+                <div class="section-img">
+                   <img src="images/kopi1 copy.png" alt="">
+                </div>
+            </div> 
+                <div class="section-coffee__story">
+                <div class="section-img">
+                     <img src="images/kopi3.png" alt="">
+                </div>
+                <div class="section-text">
+                    <h1>Piccollo</h1>
+                    <p>Mild and smooth blend featuring notes of toasted almond and dried cherry.</p>
+                </div>
+            </div>
+                 <div class="section-coffee__story">
+                <div class="section-text">
+                     <h1>Planalto</h1>
+                     <p>Brazilian dark roast with rich and velvety body, and hints of fruits and nuts.</p>
+                </div>
+                <div class="section-img">
+                   <img src="images/kopi2 (1).png" alt="">
+                </div>
+            </div> 
+        </section>
+    </main>
+    <footer>
+       <div class="footer-left">
+        <a href="#"><img src="images/Group 3614.png" alt=""></a>
+       </div>
+       <ul class="footer-center">
+             <li><a href="">Home</a></li>
+             <li><a href="">About us</a></li>
+             <li><a href="">Create your plan</a></li>
+           </ul>
+       <div class="footer-right">
+        <img src="images/Path.svg" alt="">
+        <img src="images/Path (1).svg" alt="">
+        <img src="images/Shape.svg" alt="">
+       </div>
+    </footer>
+</body>
+<style>
+    @import url('https://fonts.cdnfonts.com/css/roboto');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: inherit;
+    font-family: 'Roboto', sans-serif;
+    transition: 0.3s ease-in-out;
+    list-style: none;
+}
+
+.container {
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+header {
+    background: #F3D7B7;
+    height: 100vh;
+}
+
+nav {
+    padding: 27px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-right {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-right a {
+    font-size: 16px;
+    color: #333333;
+    font-weight: 700;
+}
+
+.nav-right a:hover {
+    color: #0A775F;
+}
+
+.showcase-left h1 {
+    max-width: 447px;
+    font-size: 63px;
+    font-weight: 700;
+    line-height: 100%;
+}
+
+.showcase-left p {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    padding: 47px 0;
+    color: #333333;
+}
+
+.showcase {
+    display: flex;
+    padding-top: 130px;
+    gap: 216px;
+}
+
+button {
+    background: #0A775F;
+    padding: 15px;
+    border-radius: 20px;
+    border: 2px solid transparent;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 100%;
+}
+
+button:hover {
+    background: transparent;
+    border: #0A775F 2px solid;
+    color: #0A775F;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.showcase-right {
+    position: relative;
+}
+
+.showcase-right .circle {
+    position: absolute;
+    top: -100px;
+    left: -100px;
+    animation-name: circle;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes circle {
+    from {
+        transform: rotate(0);
+    }
+
+    to {
+        transform: rotate(350deg);
+    }
+}
+
+.container__second {
+    max-width: 70%;
+    margin: 0 auto;
+}
+
+.main-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 0;
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.section-coffee__story {
+    display: flex;
+    gap: 117px;
+    align-items: center;
+}
+
+.section-text h1 {
+    font-size: 48px;
+    font-weight: 500;
+    color: #333333;
+    line-height: 100%;
+    font-weight: 700;
+
+}
+
+.section-text p {
+    font-size: 22px;
+    color: #333333;
+    font-weight: 400;
+    line-height: 34px;
+    padding: 10px 0;
+    max-width: 454px;
+}
+
+.section-img img {
+    max-width: 451px;
+}
+
+.section-coffee__story:hover {
+    box-shadow: 4px 4px 14px 4px grey;
+    border-radius: 30px;
+    padding: 15px;
+}
+
+.section-coffee__story:hover img {
+    animation-name: img-rotation;
+    animation-duration: 1.3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.section-coffee__story:hover h1 {
+    color: #0A775F;
+}
+
+@keyframes img-rotation {
+    from {
+        transform: rotate(-15deg);
+    }
+
+    to {
+        transform: rotate(15deg)
+    }
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 20px;
+    background: #F3D7B7;
+}
+
+.footer-center {
+    display: flex;
+    gap: 40px;
+}
+
+.footer-center a {
+    font-size: 16px;
+    color: #333333;
+    font-weight: 700;
+}
+
+.footer-center a:hover {
+    color: #0A775F;
+}
+
+.footer-right img {
+    padding: 10px;
+}
+</style>
+</html>
